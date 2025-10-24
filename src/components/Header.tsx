@@ -17,9 +17,12 @@ const Header = () => {
       <div className="container mx-auto px-6 py-4">
         <div className="flex items-center justify-between">
           <a href="#" className="flex items-center space-x-3">
-            <div className="w-10 h-10 bg-gradient-to-br from-secondary to-primary rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-xl">T</span>
-            </div>
+            {/* Logo como imagem estática em /public/Logo.png (arquivo anexado) */}
+            <img
+              src="/Logo.png"
+              alt="Turbine logo"
+              className="w-10 h-10 rounded-lg object-cover"
+            />
             <div>
               <span className="text-xl font-bold text-foreground">TURBINE</span>
               <span className="text-xl font-bold text-accent ml-1">TECH</span>
