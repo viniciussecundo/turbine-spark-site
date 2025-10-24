@@ -36,12 +36,6 @@ const Header = () => {
                 {link.label}
               </a>
             ))}
-            <a href="/uikit" className="text-muted-foreground hover:text-accent transition-colors duration-300">
-              UI Kit
-            </a>
-            <a href="/componentes" className="text-muted-foreground hover:text-accent transition-colors duration-300">
-              Componentes
-            </a>
             <Button className="bg-primary hover:bg-secondary">
               Solicitar Proposta
             </Button>
@@ -67,12 +61,6 @@ const Header = () => {
                 {link.label}
               </a>
             ))}
-            <a href="/uikit" className="text-muted-foreground hover:text-accent transition-colors duration-300" onClick={() => setIsMenuOpen(false)}>
-              UI Kit
-            </a>
-            <a href="/componentes" className="text-muted-foreground hover:text-accent transition-colors duration-300" onClick={() => setIsMenuOpen(false)}>
-              Componentes
-            </a>
             <Button className="bg-primary hover:bg-secondary w-full">
               Solicitar Proposta
             </Button>
