@@ -26,7 +26,7 @@ All colors MUST be HSL.
     --muted: 220 40% 15%;
     --muted-foreground: 220 20% 65%;
 
-    --accent: 20 100% 68%;
+    --accent: 192 85% 65%;
     --accent-foreground: 220 85% 4%;
 
     --destructive: 0 84.2% 60.2%;
@@ -38,10 +38,10 @@ All colors MUST be HSL.
 
     --radius: 0.75rem;
 
-    /* Turbine Tech Custom Tokens - Logo Inspired */
+    /* Turbine Tech Custom Tokens - Cool Tones Only */
     --gradient-hero: linear-gradient(135deg, hsl(220, 85%, 4%) 0%, hsl(221, 75%, 8%) 30%, hsl(259, 70%, 20%) 70%, hsl(197, 100%, 30%) 100%);
     --gradient-primary: linear-gradient(135deg, hsl(197, 100%, 50%) 0%, hsl(259, 70%, 58%) 100%);
-    --gradient-secondary: linear-gradient(135deg, hsl(259, 70%, 58%) 0%, hsl(20, 100%, 68%) 100%);
+    --gradient-secondary: linear-gradient(135deg, hsl(259, 70%, 58%) 0%, hsl(192, 85%, 65%) 100%);
     --gradient-card: linear-gradient(135deg, hsl(221, 75%, 6%) 0%, hsl(259, 70%, 12%) 100%);
     --shadow-glow: 0 0 40px hsl(197, 100%, 50%, 0.3);
     --shadow-glow-purple: 0 0 40px hsl(259, 70%, 58%, 0.3);
