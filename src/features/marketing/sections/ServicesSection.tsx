@@ -55,13 +55,17 @@ const services = [
 
 const ServicesSection = () => {
   return (
-    <section id="services" className="py-20 bg-background">
-      <div className="container mx-auto px-6">
-        <div className="text-center mb-16">
+    <section id="services" className="py-20 bg-background relative overflow-hidden">
+      {/* Subtle background effects */}
+      <div className="absolute inset-0 bg-[linear-gradient(rgba(93,187,240,0.01)_1px,transparent_1px),linear-gradient(90deg,rgba(93,187,240,0.01)_1px,transparent_1px)] bg-[size:60px_60px]" />
+      <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-secondary/5 rounded-full blur-3xl" />
+      
+      <div className="container mx-auto px-6 relative z-10">
+        <div className="text-center mb-16 animate-fade-in">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Soluções que <span className="text-accent">transformam</span> negócios
+            Soluções que <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">transformam</span> negócios
           </h2>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
+          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
             Desenvolvemos software sob medida para resolver problemas reais e gerar resultados mensuráveis
           </p>
         </div>
@@ -72,18 +76,24 @@ const ServicesSection = () => {
             return (
               <div
                 key={index}
-                className="bg-card rounded-2xl p-8 border border-secondary/30 hover:border-secondary/60 transition-all duration-300 hover:scale-105 hover:shadow-[var(--shadow-card)] group"
+                className="relative bg-card/50 backdrop-blur-sm rounded-2xl p-8 border border-primary/20 hover:border-primary/60 transition-all duration-300 hover:scale-105 group animate-fade-in-up"
+                style={{ 
+                  animationDelay: `${index * 0.1}s`,
+                  boxShadow: '0 8px 32px 0 rgba(0, 180, 255, 0.1)'
+                }}
               >
-                <div className="mb-6">
+                <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-secondary/5 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity" />
+                <div className="mb-6 relative z-10">
                   <div
-                    className="w-14 h-14 rounded-xl flex items-center justify-center mb-4"
-                    style={{ background: "var(--gradient-card)" }}
+                    className="w-14 h-14 rounded-xl flex items-center justify-center mb-4 relative"
+                    style={{ background: "var(--gradient-primary)" }}
                   >
                     <Icon className="text-white" size={28} />
+                    <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-primary to-accent opacity-0 group-hover:opacity-100 blur-md transition-opacity" />
                   </div>
-                  <h3 className="text-2xl font-bold mb-2 text-foreground">{service.title}</h3>
-                  <p className="text-destructive text-sm mb-3">Problema: {service.problem}</p>
-                  <p className="text-muted-foreground">{service.description}</p>
+                  <h3 className="text-2xl font-bold mb-2 text-white">{service.title}</h3>
+                  <p className="text-destructive/80 text-sm mb-3 font-medium">⚠ {service.problem}</p>
+                  <p className="text-gray-300">{service.description}</p>
                 </div>
 
                 <div className="mb-6">
@@ -100,7 +110,7 @@ const ServicesSection = () => {
 
                 <Button
                   variant="outline"
-                  className="w-full border-2 border-accent text-accent hover:bg-accent hover:text-background"
+                  className="relative z-10 w-full border-2 border-primary/40 text-primary hover:bg-primary hover:text-white transition-all duration-300 hover:shadow-[0_0_20px_rgba(0,180,255,0.4)]"
                 >
                   Quero esse projeto
                 </Button>
