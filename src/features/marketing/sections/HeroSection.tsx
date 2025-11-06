@@ -8,12 +8,15 @@ const HeroSection = () => {
       className="min-h-screen flex items-center justify-center relative overflow-hidden"
       style={{ background: "var(--gradient-hero)" }}
     >
-      {/* Grid Pattern Background */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(93,187,240,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(93,187,240,0.03)_1px,transparent_1px)] bg-[size:50px_50px]" />
+      {/* Grid Pattern Background - More Subtle */}
+      <div className="absolute inset-0 bg-[linear-gradient(rgba(93,187,240,0.015)_1px,transparent_1px),linear-gradient(90deg,rgba(93,187,240,0.015)_1px,transparent_1px)] bg-[size:60px_60px]" />
       
-      {/* Radial Blur Effects */}
-      <div className="absolute top-20 left-20 w-96 h-96 bg-primary/20 rounded-full blur-3xl animate-pulse" />
-      <div className="absolute bottom-20 right-20 w-96 h-96 bg-accent/20 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }} />
+      {/* Noise Texture */}
+      <div className="absolute inset-0 opacity-[0.02] bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48ZmlsdGVyIGlkPSJhIj48ZmVUdXJidWxlbmNlIGJhc2VGcmVxdWVuY3k9Ii43NSIgc3RpdGNoVGlsZXM9InN0aXRjaCIgdHlwZT0iZnJhY3RhbE5vaXNlIi8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjMwMCIgaGVpZ2h0PSIzMDAiIGZpbHRlcj0idXJsKCNhKSIgb3BhY2l0eT0iMC4wNSIvPjwvc3ZnPg==')]" />
+      
+      {/* Radial Blur Effects - Darker Glow */}
+      <div className="absolute top-20 left-20 w-[500px] h-[500px] bg-primary/10 rounded-full blur-3xl animate-pulse" />
+      <div className="absolute bottom-20 right-20 w-[500px] h-[500px] bg-accent/10 rounded-full blur-3xl animate-pulse" style={{ animationDelay: '1s' }} />
 
       <div className="container mx-auto px-6 relative z-10 text-center pt-20">
         {/* Glass Card for Title */}
@@ -59,8 +62,8 @@ const HeroSection = () => {
         {/* Floating Dashboard Preview Card */}
         <div className="mt-16 max-w-4xl mx-auto animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
           <div className="relative group">
-            <div className="absolute inset-0 bg-gradient-to-r from-primary to-accent rounded-2xl blur-xl opacity-30 group-hover:opacity-50 transition-opacity" />
-            <div className="relative bg-card/50 backdrop-blur-md border border-white/10 rounded-2xl p-6 shadow-2xl">
+            <div className="absolute inset-0 bg-gradient-to-r from-primary to-accent rounded-2xl blur-xl opacity-20 group-hover:opacity-40 transition-opacity" />
+            <div className="relative bg-card/40 backdrop-blur-md border border-accent/30 rounded-2xl p-6 shadow-2xl" style={{ boxShadow: 'var(--shadow-neon)' }}>
               <div className="flex items-center justify-between mb-4">
                 <h3 className="text-white font-semibold">Dashboard Preview</h3>
                 <div className="flex gap-2">
