@@ -9,7 +9,7 @@ const HeroSection = () => {
       style={{ background: "var(--gradient-hero)" }}
     >
       {/* Grid Pattern Background - More Subtle */}
-      <div className="absolute inset-0 bg-[linear-gradient(rgba(93,187,240,0.08)_1px,transparent_1px),linear-gradient(90deg,rgba(93,187,240,0.08)_1px,transparent_1px)] bg-[size:60px_60px]" />
+      <div className="absolute inset-0 bg-[linear-gradient(rgba(93,187,240,0.015)_1px,transparent_1px),linear-gradient(90deg,rgba(93,187,240,0.015)_1px,transparent_1px)] bg-[size:60px_60px]" />
       
       {/* Noise Texture */}
       <div className="absolute inset-0 opacity-[0.02] bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48ZmlsdGVyIGlkPSJhIj48ZmVUdXJidWxlbmNlIGJhc2VGcmVxdWVuY3k9Ii43NSIgc3RpdGNoVGlsZXM9InN0aXRjaCIgdHlwZT0iZnJhY3RhbE5vaXNlIi8+PC9maWx0ZXI+PHJlY3Qgd2lkdGg9IjMwMCIgaGVpZ2h0PSIzMDAiIGZpbHRlcj0idXJsKCNhKSIgb3BhY2l0eT0iMC4wNSIvPjwvc3ZnPg==')]" />
