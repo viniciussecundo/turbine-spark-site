@@ -1,4 +1,4 @@
-import { ArrowDown, Check, BarChart3, TrendingUp, Zap } from "lucide-react";
+import { ArrowDown, Check } from "lucide-react";
 
 import { Button } from "@/shared/components/ui/button";
 
@@ -59,39 +59,6 @@ const HeroSection = () => {
           </div>
         </div>
 
-        {/* Floating Dashboard Preview Card */}
-        <div className="mt-16 max-w-4xl mx-auto animate-fade-in-up" style={{ animationDelay: '0.3s' }}>
-          <div className="relative group">
-            <div className="absolute inset-0 bg-gradient-to-r from-primary to-accent rounded-2xl blur-xl opacity-20 group-hover:opacity-40 transition-opacity" />
-            <div className="relative bg-card/40 backdrop-blur-md border border-accent/30 rounded-2xl p-6 shadow-2xl" style={{ boxShadow: 'var(--shadow-neon)' }}>
-              <div className="flex items-center justify-between mb-4">
-                <h3 className="text-white font-semibold">Dashboard Preview</h3>
-                <div className="flex gap-2">
-                  <div className="w-3 h-3 rounded-full bg-red-500" />
-                  <div className="w-3 h-3 rounded-full bg-yellow-500" />
-                  <div className="w-3 h-3 rounded-full bg-green-500" />
-                </div>
-              </div>
-              <div className="grid grid-cols-3 gap-4">
-                <div className="bg-background/50 rounded-lg p-4 border border-white/5">
-                  <BarChart3 className="text-primary mb-2" size={24} />
-                  <p className="text-gray-400 text-sm">Vendas</p>
-                  <p className="text-white font-bold text-xl">+127%</p>
-                </div>
-                <div className="bg-background/50 rounded-lg p-4 border border-white/5">
-                  <TrendingUp className="text-accent mb-2" size={24} />
-                  <p className="text-gray-400 text-sm">Crescimento</p>
-                  <p className="text-white font-bold text-xl">+89%</p>
-                </div>
-                <div className="bg-background/50 rounded-lg p-4 border border-white/5">
-                  <Zap className="text-secondary mb-2" size={24} />
-                  <p className="text-gray-400 text-sm">Performance</p>
-                  <p className="text-white font-bold text-xl">98%</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
 
       <a
